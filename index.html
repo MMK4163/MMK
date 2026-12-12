@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="MMK — an interactive star atlas. A hand-plotted sky of constellations you can explore." />
+<title>MMK · Interactive Star Atlas</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <canvas id="sky-canvas" aria-hidden="true"></canvas>
+  <svg id="sky-svg" role="img" aria-label="Interactive constellation map"></svg>
+
+  <header class="brand">
+    <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 1.5 L14.1 9.9 L22.5 12 L14.1 14.1 L12 22.5 L9.9 14.1 L1.5 12 L9.9 9.9 Z" />
+    </svg>
+    <div class="brand-text">
+      <h1>MMK</h1>
+      <p>Interactive Star Atlas</p>
+    </div>
+  </header>
+
+  <nav class="controls" aria-label="Display options">
+    <button id="btn-names" class="pill" aria-pressed="false">
+      <span class="pill-dot"></span>Star names
+    </button>
+    <button id="btn-meteors" class="pill" aria-pressed="true">
+      <span class="pill-dot"></span>Meteors
+    </button>
+  </nav>
+
+  <aside class="sidebar" id="sidebar" aria-label="Constellation index"></aside>
+
+  <section class="panel" id="panel" aria-live="polite" aria-hidden="true"></section>
+
+  <p class="hint" id="hint">
+    <span>Hover to preview</span><i>·</i><span>Click a constellation</span><i>·</i><span>← → to browse</span>
+  </p>
+
+  <script src="app.js"></script>
+</body>
+</html>
